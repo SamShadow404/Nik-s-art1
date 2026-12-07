@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2ec">
+    <meta name="description" content="Selected artwork by Nik — illustrations, paintings, and experiments.">
+    <title>Nik — Artist & Illustrator</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Nik, home">nik<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Independent artist & illustrator</p>
+          <h1>Making room<br>for <span class="serif-italic">wonder.</span></h1>
+          <p class="hero-intro">A little collection of things made with color, curiosity, and a willingness to follow the weird idea.</p>
+          <a class="text-link" href="#work">Take a look around <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Abstract illustration of a sun over a winding blue river" role="img">
+          <div class="hero-art-note">A study in<br>slow mornings</div>
+          <span class="sun"></span>
+          <span class="hill hill-back"></span>
+          <span class="hill hill-front"></span>
+          <span class="river"></span>
+          <span class="hero-art-index">01 / 04</span>
+        </div>
+        <span class="hero-side-note">A practice in noticing</span>
+      </section>
+
+      <section class="work-section" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A few things I’ve made</p>
+            <h2>Selected <span class="serif-italic">work</span></h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter artwork">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>04</span></button>
+            <button class="filter-button" type="button" data-filter="illustration" aria-pressed="false">Illustration</button>
+            <button class="filter-button" type="button" data-filter="painting" aria-pressed="false">Painting</button>
+            <button class="filter-button" type="button" data-filter="play" aria-pressed="false">Play</button>
+          </div>
+        </div>
+
+        <div class="art-grid">
+          <article class="art-card" data-category="illustration">
+            <div class="artwork artwork-orbit" role="img" aria-label="Abstract orange and lilac shapes orbiting a blue circle">
+              <span class="orbit-circle"></span><span class="orbit-sun"></span><span class="orbit-shape"></span><span class="orbit-caption">keep<br>looking</span>
+            </div>
+            <div class="art-caption"><div><h3>Small Orbit</h3><p>Illustration</p></div><span>2025</span></div>
+          </article>
+          <article class="art-card" data-category="painting">
+            <div class="artwork artwork-garden" role="img" aria-label="Layered abstract garden in green, pink, and yellow">
+              <span class="garden-sun"></span><span class="garden-stem stem-one"></span><span class="garden-stem stem-two"></span><span class="garden-flower flower-one"></span><span class="garden-flower flower-two"></span><span class="garden-leaf"></span><span class="garden-ground"></span>
+            </div>
+            <div class="art-caption"><div><h3>Somewhere Green</h3><p>Painting</p></div><span>2025</span></div>
+          </article>
+          <article class="art-card" data-category="play">
+            <div class="artwork artwork-still" role="img" aria-label="Playful still life with a red vase, lemon, and checkerboard">
+              <span class="still-table"></span><span class="still-vase"></span><span class="still-lemon"></span><span class="still-checker"></span><span class="still-spark">✳</span>
+            </div>
+            <div class="art-caption"><div><h3>Table for One</h3><p>Play</p></div><span>2024</span></div>
+          </article>
+          <article class="art-card" data-category="illustration">
+            <div class="artwork artwork-night" role="img" aria-label="A tiny house under a starry violet night sky">
+              <span class="night-moon"></span><span class="night-star star-one">✳</span><span class="night-star star-two">✦</span><span class="night-house"></span><span class="night-window"></span><span class="night-ground"></span>
+            </div>
+            <div class="art-caption"><div><h3>After the Rain</h3><p>Illustration</p></div><span>2024</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-mark" aria-hidden="true"><span>n</span><span>✳</span></div>
+        <div class="about-copy">
+          <p class="eyebrow">A little about me</p>
+          <h2>Curious by nature.<br><span class="serif-italic">Making things by hand.</span></h2>
+          <p>I’m Nik, an artist who likes imperfect lines, unlikely color combinations, and the stories hidden in everyday things. This is a home for the finished pieces, the experiments, and everything in between.</p>
+          <a class="text-link" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <p class="eyebrow">For a project, a question, or just to say hi</p>
+        <h2>Let’s make<br><span class="serif-italic">something good.</span></h2>
+        <a class="contact-link" href="mailto:your-email@example.com">your-email@example.com <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#home">nik<span>.</span></a>
+      <p>Made with curiosity, wherever I am.</p>
+      <a href="#home">Back to top ↑</a>
+      <span class="copyright">© <span id="year">2025</span> Nik</span>
+    </footer>
+  </body>
+</html>
